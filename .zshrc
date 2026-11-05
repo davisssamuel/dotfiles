@@ -30,7 +30,6 @@ bashcompinit
 # Autosuggestions
 source /opt/local/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 export ZSH_AUTOSUGGEST_STRATEGY=(history completion)
-export ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=#5c6370'
 
 # Keybinds
 bindkey '^p' history-search-backward
@@ -51,7 +50,7 @@ export FZF_DEFAULT_OPTS='--style=minimal --info=hidden --color=bw'
 
 # Aliases
 alias fman="compgen -c | fzf | xargs man"
-alias fps="ps -o pid,tty,comm | fzf -m --header=\"Select process to kill\" --header-lines=1 | awk '{print \$1}' | xargs kill"
+alias fps="ps -eo pid,tty,comm | fzf -m --header=\"Select process to kill\" --header-lines=1 | awk '{print \$1}' | xargs kill"
 
 # Java
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/openjdk17-temurin/Contents/Home
