@@ -52,6 +52,12 @@ export FZF_DEFAULT_OPTS='--style=minimal --info=hidden --color=bw'
 alias fman="compgen -c | fzf | xargs man"
 alias fps="ps -eo pid,tty,comm | fzf -m --header=\"Select process to kill\" --header-lines=1 | awk '{print \$1}' | xargs kill"
 
+# Cargo
+export PATH="$HOME/.cargo/bin:$PATH"
+
 # Java
-export JAVA_HOME=/Library/Java/JavaVirtualMachines/openjdk17-temurin/Contents/Home
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk-25-eclipse-temurin.jdk/Contents/Home
 export PATH="$JAVA_HOME/bin:$PATH"
+
+# User binaries
+export PATH="$HOME/.local/bin:$PATH"
