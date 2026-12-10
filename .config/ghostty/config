@@ -1,6 +1,7 @@
 # General
-theme = Atom One Dark 
-font-family = Fira Code
+theme = slate_modern 
+font-family = Intel One Mono
+font-size = 14
 
 # Window
 window-decoration = true

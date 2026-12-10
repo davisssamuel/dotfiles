@@ -1,19 +1,21 @@
 [general]
 live_config_reload = true
-import = ["./themes/github_light.toml"]
+import = ["./themes/slate_modern.toml"]
 
 [font]
-size = 13.0
+size = 14.0
+offset = { x = 0, y = 4 }
+glyph_offset = { x = 0, y = 2 }
 
 [font.normal]
-family = "CommitMono Nerd Font" 
+family = "Intel One Mono" 
 style  = "Regular"
 
 [font.bold]
-style = "Regular"
+style = "Bold"
 
 [font.italic]
-style = "Regular"
+style = "Italic"
 
 [window]
 decorations   = "full"
