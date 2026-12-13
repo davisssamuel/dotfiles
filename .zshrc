@@ -40,7 +40,8 @@ bindkey '^y' autosuggest-accept
 export TIMEFMT=$'\nreal\t%*E\nuser\t%*U\nsys\t%*S'
 
 # Manpager
-export MANPAGER='nvim +Man!'
+# export MANPAGER='nvim +Man!'
+export MANPAGER="vim +MANPAGER --not-a-term -"
 export MANCOLOR=true
 
 # Fzf
